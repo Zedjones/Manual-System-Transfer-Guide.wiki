@@ -1,9 +1,9 @@
-## **Please read the following paragraphs before starting the guide.** 
+### **Please read the following paragraphs before starting the guide.** 
 
-###**Be aware that following this guide and transferring to a sysNAND without A9LH can cause a brick. Also, make sure to the follow the guide word for word and do not stray unnecessarily from it.**
+##### **Be aware that following this guide and transferring to a sysNAND without A9LH can cause a brick. Also, make sure to the follow the guide word for word and do not stray unnecessarily from it.**
 
 Some basic terminology I'll be using:
-* Donor system - System the data is coming from, being transferred from, however you want to say it.
+* Donor system - System the data is coming from (i.e. being transferred from).
 * Target system - System that the data is being transferred to.
 * A9LH - arm9loaderhax, documented [here](http://delebile.bplaced.net/topic.php?id=9) with an installation guide by Plailect [here](https://github.com/Plailect/Guide/wiki).
 * sysNAND - Your system NAND, the NAND that your CFW will load if you finished Plailect's guide and are running A9LH.
