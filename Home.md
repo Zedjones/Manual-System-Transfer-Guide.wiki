@@ -7,7 +7,7 @@ Some basic terminology I'll be using:
 * Target system - System that the data is being transferred to.
 * A9LH - arm9loaderhax, documented [here](http://delebile.bplaced.net/topic.php?id=9) with an installation guide by Plailect [here](https://github.com/Plailect/Guide/wiki).
 * sysNAND - Your system NAND, the NAND that your CFW will load if you finished Plailect's guide and are running A9LH.
-* emuNAND/redNAND - Both a type of redirected NAND that exists on the SD card, those without A9LH are likely using this.
+* emuNAND/redNAND - A redirected NAND that exists on the SD card, those without A9LH are likely using this.
 
 This guide will allow you to perform a manual system transfer. It is similar to Nintendo's official system transfer method, but there are some very distinct differences. 
 
