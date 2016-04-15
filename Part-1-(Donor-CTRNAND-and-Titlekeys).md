@@ -39,7 +39,7 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 3. Select `Decrypt9WIP` in the Homebrew Launcher. 
 4. Follow steps 5-22 in the instructions above. 
 
-### Method Without Working Donor Console (assuming you have the files in the top paragraph)
+## Method Without Working Donor Console (assuming you have the files in the top paragraph)
 #### With Decrypted CTRNAND
 1. Simply create a folder on the Desktop called `Manual System Transfer` and put the decrypted `CTRNAND.bin` in the folder.
 2. In addition, you can also move over the `decTitleKeys.bin` into the folder if you have it.
