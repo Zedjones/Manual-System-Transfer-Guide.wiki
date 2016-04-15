@@ -7,5 +7,7 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 * A donor console with A9LH or a way to access HBL on a 9.0 sysNAND or emuNAND
 
 #### Instructions for A9LH
+##### You may skip steps 1 - x if you've followed Plailect's guide.
 1. 
+
 
