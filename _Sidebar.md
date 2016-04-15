@@ -1,3 +1,3 @@
 [Home](https://github.com/Zedjones/Manual-System-Transfer-Guide/wiki)
 
-[Part 1 - Extracting the CTRNAND](https://github.com/Zedjones/Manual-System-Transfer-Guide/wiki/Part-1-%28Extracting-the-donor-CTRNAND%29)
+[Part 1 - Donor CTRNAND/Titlekeys](https://github.com/Zedjones/Manual-System-Transfer-Guide/wiki/Part-1-%28Donor-CTRNAND-and-Titlekeys%29)
