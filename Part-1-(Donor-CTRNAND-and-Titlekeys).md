@@ -15,22 +15,23 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 5. Select `Titlekey Decrypt Options`.
 6. If you want to keep the legit games/themes on your sysNAND, select `Titlekey Decrypt (SysNAND)`.
 7. If you want to keep the legit games/themes on your redNAND/emuNAND, select `Titlekey Decrypt (EmuNAND)`.
-8. When prompted to choose a name, simply choose the default `decTitleKeys.bin` and hit A.
-9. Hit B twice to return to the main menu for Decrypt9.
-10. **If you are transferring from a sysNAND, follow steps 11-14. Otherwise, skip to step 16.**
-11. Select `SysNAND Options`.
-12. Select `Partiton Dump...`.
-13. Select `Dump CTRNAND Partition`.
-14. Choose the default `CTRNAND.bin` and hit A. 
-15. Once this has finished, hit B twice to return to the main menu of Decrypt9.
-16. **If you are transferring from a redNAND/emuNAND, follow steps 16-19. Otherwise, skip to step 22.**
-17. Select `EmuNAND Options`.
-18. Select `Partiton Dump...`.
-19. Select `Dump CTRNAND Partition`.
-20. Choose the default `CTRNAND.bin` and hit A. 
-21. Once this has finished, hit B twice to return to the main menu of Decrypt9. 
-22. Create a folder on your Desktop (or wherever, really) called `Manual System Transfer`.
-22. Hit Select to eject your SD card and copy `decTitleKey.bin` and `CTRNAND.bin` from the root of your SD into `Manual System Transfer`.
+8. For emuNAND, when prompted to choose a name, hit down on the D-Pad and choose `decTitleKeys_emu.bin` and hit A.
+9. For sysNAND, when prompted to choose a name, hit down on the D-Pad and choose `decTitleKeys_sys.bin` and hit A.
+10. Hit B twice to return to the main menu for Decrypt9.
+11. **If you are transferring from a sysNAND, follow steps 11-14. Otherwise, skip to step 17.**
+12. Select `SysNAND Options`.
+13. Select `Partiton Dump...`.
+14. Select `Dump CTRNAND Partition`.
+15. Choose the default `CTRNAND.bin` and hit A. 
+16. Once this has finished, hit B twice to return to the main menu of Decrypt9.
+17. **If you are transferring from a redNAND/emuNAND, follow steps 16-19. Otherwise, skip to step 23.**
+18. Select `EmuNAND Options`.
+19. Select `Partiton Dump...`.
+20. Select `Dump CTRNAND Partition`.
+21. Choose the default `CTRNAND.bin` and hit A. 
+22. Once this has finished, hit B twice to return to the main menu of Decrypt9. 
+23. Create a folder on your Desktop (or wherever, really) called `Manual System Transfer`.
+24. Hit Select to eject your SD card and copy `decTitleKey.bin` and `CTRNAND.bin` from the root of your SD into `Manual System Transfer`.
 
 #### Instructions for HBL and 9.0 NAND
 1. Copy the `Decrypt9WIP` folder from the Decrypt9 zip into /3ds/ on your SD card.
