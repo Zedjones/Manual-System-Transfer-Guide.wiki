@@ -9,7 +9,7 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 #### Instructions for A9LH
 ##### You may skip steps 1 and 2 if you've followed Plailect's guide.
 1. If you're using AuReiNand, rename `Decrypt9WIP.bin` to `default.bin` and place it in `/aurei/payloads` on your SD.
-2. If you're using BootCTR9, copy the `[KEY_X]` section of Plailect's [boot_config.ini](https://gist.github.com/Plailect/66566928c286de6ecf61) into your own boot_config.ini on the root of your SD and place `Decrypt9WIP.bin` in /a9lh/ on your SD.
+2. If you're using BootCTR9, copy the `[KEY_X]` section of Plailect's [boot_config.ini](https://gist.github.com/Plailect/66566928c286de6ecf61) into your own boot_config.ini on the root of your SD and place `Decrypt9WIP.bin` in `/a9lh/` on your SD.
 3. Insert your SD into your system.
 4. Boot while holding either L+R (AuReiNand) or X (BootCTR9) to access Decrypt9.
 5. Select `Titlekey Decrypt Options`.
