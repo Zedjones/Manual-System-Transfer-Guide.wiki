@@ -8,6 +8,7 @@ Some basic terminology I'll be using:
 * A9LH - arm9loaderhax, documented [here](http://delebile.bplaced.net/topic.php?id=9) with an installation guide by Plailect [here](https://github.com/Plailect/Guide/wiki).
 * sysNAND - Your system NAND, the NAND that your CFW will load if you finished Plailect's guide and are running A9LH.
 * emuNAND/redNAND - A redirected NAND that exists on the SD card, those without A9LH are likely using this.
+* HBL - [Homebrew Launcher](http://smealum.github.io/3ds/) by smealum
 
 This guide will allow you to perform a manual system transfer. It is similar to Nintendo's official system transfer method, but there are some very distinct differences. 
 
