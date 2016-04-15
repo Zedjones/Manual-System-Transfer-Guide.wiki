@@ -15,7 +15,7 @@ Things that you will not retain on the console you are transferring to:
 * Nintendo Network ID (NNID)
 * Non-legit games
 * Non-legit themes
-* If you do not have a working donor console and have not dumped your decrypted titlekeys, you will also lose your legit games and themes until you are able to regain access to your NNID (and even then some might be lost).
+* If you do not have a working donor console and have not dumped your decrypted titlekeys, you will also lose your legit games and themes until you are able to regain access to your NNID (and even then some might be lost)
 
 Things that you will retain on the console you are transferring to:
 * Saves from games installed on SD
