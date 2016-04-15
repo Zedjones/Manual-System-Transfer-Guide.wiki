@@ -1,1 +1,0 @@
-**To start this guide, you will need two functioning 3DS consoles or a decrypted CTRNAND (Decrypt9 does this when extracting) from the donor system if it is bricked or unable to system transfer. Alternatively, you can also use nand.fat16.xorpad and just a NAND backup if you have these (you may have these files if you followed Plailect's original A9LH guide using the PC script).**
