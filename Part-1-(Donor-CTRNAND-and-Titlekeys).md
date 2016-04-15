@@ -24,7 +24,7 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 14. Choose the default `CTRNAND.bin` and hit A. 
 15. Once this has finished, hit B twice to return to the main menu of Decrypt9.
 16. **If you are transferring from a redNAND/emuNAND, follow steps 16-19. Otherwise, skip to step 22.**
-17. Select `EmuNANDNAND Options`.
+17. Select `EmuNAND Options`.
 18. Select `Partiton Dump...`.
 19. Select `Dump CTRNAND Partition`.
 20. Choose the default `CTRNAND.bin` and hit A. 
