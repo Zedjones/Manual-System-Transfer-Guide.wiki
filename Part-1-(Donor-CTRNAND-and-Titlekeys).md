@@ -31,7 +31,7 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 21. Choose the default `CTRNAND.bin` and hit A. 
 22. Once this has finished, hit B twice to return to the main menu of Decrypt9. 
 23. Create a folder on your Desktop (or wherever, really) called `Manual System Transfer`.
-24. Hit Select to eject your SD card and copy `decTitleKey.bin` and `CTRNAND.bin` from the root of your SD into `Manual System Transfer`.
+24. Hit Select to eject your SD card and copy `decTitleKeys.bin` (either sys or emu or both) and `CTRNAND.bin` from the root of your SD into `Manual System Transfer`.
 
 #### Instructions for HBL and 9.0 NAND
 1. Copy the `Decrypt9WIP` folder from the Decrypt9 zip into /3ds/ on your SD card.
@@ -40,4 +40,9 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 4. Follow steps 5-22 in the instructions above. 
 
 ### Method Without Working Donor Console (assuming you have the files in the top paragraph)
+#### With Decrypted CTRNAND
+1. Simply create a folder on the Desktop called `Manual System Transfer` and put the decrypted `CTRNAND.bin` in the folder.
+2. In addition, you can also move over the `decTitleKeys.bin` into the folder if you have it.
+
+#### With NAND backup and nand.fat16.xorpad
 1. 
