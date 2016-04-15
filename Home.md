@@ -1,6 +1,6 @@
 ## **Please read the following paragraphs before starting the guide.** 
 
-##### **Be aware that following this guide and transferring to a sysNAND without A9LH can cause a brick. Also, make sure to follow the guide word for word and do not stray unnecessarily from it. Also, keep in mind that this will invalidate all content on the target system.**
+##### **Be aware that following this guide and transferring to a sysNAND without A9LH can cause a brick. Make sure to follow the guide word for word and do not stray unnecessarily from it. Also, keep in mind that this will invalidate all content on the target system.**
 
 Some basic terminology I'll be using:
 * Donor system - System the data is coming from (i.e. being transferred from).
