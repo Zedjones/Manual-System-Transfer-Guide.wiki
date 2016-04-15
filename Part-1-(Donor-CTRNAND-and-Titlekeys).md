@@ -32,4 +32,11 @@ To start this guide, you will need two functioning 3DS consoles or a decrypted C
 22. Create a folder on your Desktop (or wherever, really) called `Manual System Transfer`.
 22. Hit Select to eject your SD card and copy `decTitleKey.bin` and `CTRNAND.bin` from the root of your SD into `Manual System Transfer`.
 
+#### Instructions for HBL and 9.0 NAND
+1. Copy the `Decrypt9WIP` folder from the Decrypt9 zip into /3ds/ on your SD card.
+2. Boot into the Homebrew Launcher on sysNAND using Menuhax or your entrypoint of choice.
+3. Select `Decrypt9WIP` in the Homebrew Launcher. 
+4. Follow steps 5-22 in the instructions above. 
 
+### Method Without Working Donor Console (assuming you have the files in the top paragraph)
+1. 
